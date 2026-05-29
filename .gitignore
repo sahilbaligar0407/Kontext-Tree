@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+viewer/node_modules/
+
+# Build output
+dist/
+viewer/dist/
+
+# RepoMind generated context (per-project; not committed)
+.repomind/
+
+# Logs and caches
+*.log
+npm-debug.log*
+.vite/
+coverage/
+
+# Environment
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+.cursor/
+
+# Local planning notes
+BuildChat.txt

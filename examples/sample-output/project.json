@@ -1,0 +1,14 @@
+{
+  "name": "sample-repo",
+  "root": "examples/sample-repo",
+  "version": "1.0.0",
+  "generatedAt": "2026-05-29T18:19:10.825Z",
+  "lastBuild": "2026-05-29T18:19:13.528Z",
+  "stats": {
+    "filesScanned": 8,
+    "filesIgnored": 0,
+    "foldersCollapsed": 0,
+    "nodesCreated": 24,
+    "featuresDetected": 5
+  }
+}

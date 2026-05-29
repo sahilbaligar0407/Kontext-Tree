@@ -1,0 +1,14 @@
+export { runBuild } from "./commands/build.js";
+export { runQueryCommand } from "./commands/query.js";
+export { runFocus } from "./commands/focus.js";
+export { runUpdate } from "./commands/update.js";
+export { runInspect } from "./commands/inspect.js";
+export { runDecisionAdd } from "./commands/decision.js";
+export { runExportVisual, buildVisualExport } from "./commands/exportVisual.js";
+export type { VisualTreeExport, VisualNode, VisualEdge } from "./commands/exportVisual.js";
+export { runQuery } from "./query/queryEngine.js";
+export type { ContextNode, ContextNodeType } from "./types/contextNode.js";
+export type { RepoIndexes } from "./types/indexes.js";
+export type { RepoMemory, FocusRing } from "./types/memory.js";
+export type { ContextPacket } from "./types/contextPacket.js";
+export type { RepomindConfig, ProjectMeta, DecisionRecord } from "./types/project.js";

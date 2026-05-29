@@ -1,0 +1,606 @@
+{
+  "nodes": [
+    {
+      "id": "node_project",
+      "name": "sample-repo",
+      "type": "project",
+      "path": ".",
+      "summary": "Project sample-repo. Detected stack: frontend (React/Vite/Next), backend (Node/Express), database (Prisma). Contains 9 top-level areas. Features: database.",
+      "importance": 0.5,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "file_package_json",
+      "name": "package.json",
+      "type": "config",
+      "path": "package.json",
+      "summary": "Database schema defining application models and relationships. Features: database. Related tags: json, config, package, dependencies, react, frontend, express, backend, database, prisma, vite.",
+      "importance": 0.75,
+      "memoryTier": "cold",
+      "tags": [
+        "json",
+        "config",
+        "package",
+        "dependencies",
+        "react",
+        "frontend",
+        "express",
+        "backend",
+        "database",
+        "prisma",
+        "vite"
+      ],
+      "position": [
+        -2.3492315519647713,
+        -3,
+        -0.8550503583141716
+      ]
+    },
+    {
+      "id": "folder_prisma",
+      "name": "prisma",
+      "type": "folder",
+      "path": "prisma",
+      "summary": "Folder prisma containing 1 file(s) and 0 subfolder(s). Notable items: schema.prisma. Related features: project_management, database. Tags: database, prisma, schema.",
+      "importance": 0.75,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        -1.250000000000001,
+        -3,
+        -2.1650635094610964
+      ]
+    },
+    {
+      "id": "file_prisma_schema_prisma",
+      "name": "schema.prisma",
+      "type": "file",
+      "path": "prisma/schema.prisma",
+      "summary": "Database schema defining application models and relationships. Exports: User, Project. Features: project_management, database. Related tags: database, prisma, schema.",
+      "importance": 0.9,
+      "memoryTier": "cold",
+      "tags": [
+        "database",
+        "prisma",
+        "schema"
+      ],
+      "position": [
+        2.0936777119396197,
+        -6,
+        -1.1307427861464079
+      ]
+    },
+    {
+      "id": "folder_frontend",
+      "name": "frontend",
+      "type": "folder",
+      "path": "frontend",
+      "summary": "Folder frontend containing 0 file(s) and 1 subfolder(s).",
+      "importance": 0.635,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        -2.349231551964771,
+        -3,
+        0.8550503583141722
+      ]
+    },
+    {
+      "id": "folder_frontend_src",
+      "name": "src",
+      "type": "folder",
+      "path": "frontend/src",
+      "summary": "Folder src containing 0 file(s) and 4 subfolder(s). Notable items: pages, components, hooks.",
+      "importance": 0.6699999999999999,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        0.9944461599748502,
+        -6,
+        1.8893710816288607
+      ]
+    },
+    {
+      "id": "folder_frontend_src_components",
+      "name": "components",
+      "type": "folder",
+      "path": "frontend/src/components",
+      "summary": "Folder components containing 1 file(s) and 0 subfolder(s). Notable items: ProjectCard.tsx. Related features: project_management. Tags: react.",
+      "importance": 0.7,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        4.708456427068403,
+        -9,
+        4.43026221190652
+      ]
+    },
+    {
+      "id": "file_frontend_src_components_ProjectCard_tsx",
+      "name": "ProjectCard.tsx",
+      "type": "file",
+      "path": "frontend/src/components/ProjectCard.tsx",
+      "summary": "React component ProjectCard.tsx. Imports api. Exports: ProjectCard. Features: project_management. Related tags: react.",
+      "importance": 0.8,
+      "memoryTier": "cold",
+      "tags": [
+        "react"
+      ],
+      "position": [
+        8.127311252557057,
+        -12,
+        8.738560214857678
+      ]
+    },
+    {
+      "id": "folder_frontend_src_hooks",
+      "name": "hooks",
+      "type": "folder",
+      "path": "frontend/src/hooks",
+      "summary": "Folder hooks containing 1 file(s) and 0 subfolder(s). Notable items: useProjects.ts. Related features: project_management. Tags: hook.",
+      "importance": 0.7,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        -1.546444970302809,
+        -9,
+        5.603381348722413
+      ]
+    },
+    {
+      "id": "file_frontend_src_hooks_useProjects_ts",
+      "name": "useProjects.ts",
+      "type": "file",
+      "path": "frontend/src/hooks/useProjects.ts",
+      "summary": "Source file useProjects.ts. Imports react, api. Exports: useProjects. Features: project_management. Related tags: hook.",
+      "importance": 0.8,
+      "memoryTier": "cold",
+      "tags": [
+        "hook"
+      ],
+      "position": [
+        1.872409855185846,
+        -12,
+        9.911679351673572
+      ]
+    },
+    {
+      "id": "folder_frontend_src_lib",
+      "name": "lib",
+      "type": "folder",
+      "path": "frontend/src/lib",
+      "summary": "Folder lib containing 1 file(s) and 0 subfolder(s). Notable items: api.ts. Related features: project_management.",
+      "importance": 0.6499999999999999,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        -2.7195641071187024,
+        -9,
+        -0.6515200486487984
+      ]
+    },
+    {
+      "id": "file_frontend_src_lib_api_ts",
+      "name": "api.ts",
+      "type": "file",
+      "path": "frontend/src/lib/api.ts",
+      "summary": "Source file api.ts. Exports: Project, apiClient. Features: project_management. Related tags: frontend, api, typescript.",
+      "importance": 0.7,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        0.6992907183699524,
+        -12,
+        3.6567779543023597
+      ]
+    },
+    {
+      "id": "folder_frontend_src_pages",
+      "name": "pages",
+      "type": "folder",
+      "path": "frontend/src/pages",
+      "summary": "Folder pages containing 1 file(s) and 0 subfolder(s). Notable items: Dashboard.tsx. Related features: dashboard. Tags: react, page.",
+      "importance": 0.74,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        3.5353372902525075,
+        -9,
+        -1.8246391854646928
+      ]
+    },
+    {
+      "id": "file_frontend_src_pages_Dashboard_tsx",
+      "name": "Dashboard.tsx",
+      "type": "file",
+      "path": "frontend/src/pages/Dashboard.tsx",
+      "summary": "React page component for Dashboard. Imports useProjects, ProjectCard, api. Exports: Dashboard. Features: dashboard. Related tags: react, page.",
+      "importance": 0.88,
+      "memoryTier": "cold",
+      "tags": [
+        "react",
+        "page"
+      ],
+      "position": [
+        6.954192115741162,
+        -12,
+        2.4836588174864653
+      ]
+    },
+    {
+      "id": "folder_server",
+      "name": "server",
+      "type": "folder",
+      "path": "server",
+      "summary": "Folder server containing 0 file(s) and 1 subfolder(s).",
+      "importance": 0.63125,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        1.9151111077974445,
+        -3,
+        -1.606969024216349
+      ]
+    },
+    {
+      "id": "folder_server_src",
+      "name": "src",
+      "type": "folder",
+      "path": "server/src",
+      "summary": "Folder src containing 0 file(s) and 1 subfolder(s). Notable items: routes.",
+      "importance": 0.6625,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        5.258788819737066,
+        -6,
+        -0.5726483009016605
+      ]
+    },
+    {
+      "id": "folder_server_src_routes",
+      "name": "routes",
+      "type": "folder",
+      "path": "server/src/routes",
+      "summary": "Folder routes containing 2 file(s) and 0 subfolder(s). Notable items: auth.ts, projects.ts. Related features: auth, api, project_management. Tags: route, api.",
+      "importance": 0.725,
+      "memoryTier": "cold",
+      "tags": [],
+      "position": [
+        8.97279908683062,
+        -9,
+        1.9682428293759986
+      ]
+    },
+    {
+      "id": "file_server_src_routes_auth_ts",
+      "name": "auth.ts",
+      "type": "file",
+      "path": "server/src/routes/auth.ts",
+      "summary": "API/route file for auth. Routes: /api/auth/signin, /api/auth/signup. Imports express. Exports: default. Features: auth, api. Related tags: route, api.",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "route",
+        "api"
+      ],
+      "position": [
+        12.391653912319274,
+        -12,
+        6.276540832327157
+      ]
+    },
+    {
+      "id": "file_server_src_routes_projects_ts",
+      "name": "projects.ts",
+      "type": "file",
+      "path": "server/src/routes/projects.ts",
+      "summary": "API/route file for projects. Routes: /api/projects. Imports express. Exports: default. Features: project_management, api. Related tags: route, api.",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "route",
+        "api"
+      ],
+      "position": [
+        5.553944261341966,
+        -12,
+        -2.3400551735751605
+      ]
+    },
+    {
+      "id": "feature_database",
+      "name": "database",
+      "type": "feature",
+      "summary": "Feature area: database. Spans 2 related file(s).",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "feature",
+        "database"
+      ],
+      "position": [
+        -1.2499999999999996,
+        -3,
+        2.165063509461097
+      ]
+    },
+    {
+      "id": "feature_project_management",
+      "name": "project-management",
+      "type": "feature",
+      "summary": "Feature area: project-management. Spans 5 related file(s).",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "feature",
+        "project-management"
+      ],
+      "position": [
+        0.4341204441673249,
+        -3,
+        -2.4620193825305203
+      ]
+    },
+    {
+      "id": "feature_dashboard",
+      "name": "dashboard",
+      "type": "feature",
+      "summary": "Feature area: dashboard. Spans 1 related file(s).",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "feature",
+        "dashboard"
+      ],
+      "position": [
+        0.43412044416732604,
+        -3,
+        2.46201938253052
+      ]
+    },
+    {
+      "id": "feature_auth",
+      "name": "auth",
+      "type": "feature",
+      "summary": "Feature area: auth. Spans 1 related file(s).",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "feature",
+        "auth"
+      ],
+      "position": [
+        1.915111107797445,
+        -3,
+        1.6069690242163481
+      ]
+    },
+    {
+      "id": "feature_api",
+      "name": "api",
+      "type": "feature",
+      "summary": "Feature area: api. Spans 2 related file(s).",
+      "importance": 0.85,
+      "memoryTier": "cold",
+      "tags": [
+        "feature",
+        "api"
+      ],
+      "position": [
+        2.5,
+        -3,
+        0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_project",
+      "target": "file_package_json",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "folder_prisma",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "folder_frontend",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "folder_server",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "feature_database",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "feature_project_management",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "feature_dashboard",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "feature_auth",
+      "kind": "structural"
+    },
+    {
+      "source": "node_project",
+      "target": "feature_api",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_prisma",
+      "target": "file_prisma_schema_prisma",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend",
+      "target": "folder_frontend_src",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src",
+      "target": "folder_frontend_src_components",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src",
+      "target": "folder_frontend_src_hooks",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src",
+      "target": "folder_frontend_src_lib",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src",
+      "target": "folder_frontend_src_pages",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src_components",
+      "target": "file_frontend_src_components_ProjectCard_tsx",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src_hooks",
+      "target": "file_frontend_src_hooks_useProjects_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src_lib",
+      "target": "file_frontend_src_lib_api_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_frontend_src_pages",
+      "target": "file_frontend_src_pages_Dashboard_tsx",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_server",
+      "target": "folder_server_src",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_server_src",
+      "target": "folder_server_src_routes",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_server_src_routes",
+      "target": "file_server_src_routes_auth_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "folder_server_src_routes",
+      "target": "file_server_src_routes_projects_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_database",
+      "target": "file_package_json",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_database",
+      "target": "file_prisma_schema_prisma",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_project_management",
+      "target": "file_prisma_schema_prisma",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_project_management",
+      "target": "file_frontend_src_components_ProjectCard_tsx",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_project_management",
+      "target": "file_frontend_src_hooks_useProjects_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_project_management",
+      "target": "file_frontend_src_lib_api_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_project_management",
+      "target": "file_server_src_routes_projects_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_dashboard",
+      "target": "file_frontend_src_pages_Dashboard_tsx",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_auth",
+      "target": "file_server_src_routes_auth_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_api",
+      "target": "file_server_src_routes_auth_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "feature_api",
+      "target": "file_server_src_routes_projects_ts",
+      "kind": "structural"
+    },
+    {
+      "source": "file_package_json",
+      "target": "file_prisma_schema_prisma",
+      "kind": "related"
+    },
+    {
+      "source": "file_prisma_schema_prisma",
+      "target": "file_frontend_src_components_ProjectCard_tsx",
+      "kind": "related"
+    },
+    {
+      "source": "file_prisma_schema_prisma",
+      "target": "file_frontend_src_hooks_useProjects_ts",
+      "kind": "related"
+    },
+    {
+      "source": "file_prisma_schema_prisma",
+      "target": "file_frontend_src_lib_api_ts",
+      "kind": "related"
+    },
+    {
+      "source": "file_server_src_routes_auth_ts",
+      "target": "file_server_src_routes_projects_ts",
+      "kind": "related"
+    }
+  ],
+  "meta": {
+    "generatedAt": "2026-05-29T18:19:14.587Z",
+    "nodeCount": 24,
+    "edgeCount": 39,
+    "rootId": "node_project"
+  }
+}
