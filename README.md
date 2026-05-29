@@ -1,4 +1,4 @@
-# K-Ary Tree Context
+# K-Ary Context Tree
 
 **Repomind** compiles a codebase into a persistent, structured, queryable context map for AI coding agents. Instead of re-scanning entire repositories, agents retrieve compact **context packets** with the right files, summaries, feature links, and working memory.
 
